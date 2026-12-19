@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Keepsake</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #27303f;
+    background: #fbf8f2;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; overflow-wrap: break-word; hyphens: auto; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  .meta { color: #566073; font-size: 0.9rem; margin-bottom: 2em; }
+  .placeholder { background: #f3e3bf; color: #7a4e0e; padding: 0 4px; border-radius: 3px; }
+  .note {
+    background: #eef1f6; border-left: 3px solid #2c4c8c; padding: 12px 16px;
+    border-radius: 4px; font-size: 0.92rem; margin-bottom: 2em;
+  }
+  ul { padding-left: 1.3em; }
+  a { color: #2c4c8c; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1b1f27; color: #e7ecf5; }
+    .note { background: #2a3040; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Keepsake Privacy Policy</h1>
+<p class="meta">Effective date: December 19, 2026 · <a href="privacy.html" lang="ru" hreflang="ru">Русский</a></p>
+
+<h2>Who we are</h2>
+<p>Keepsake (<code>com.kristinanikolaeva.diary</code>) is developed by Kristina Nikolaeva (“we”, “the developer”). Contact for privacy questions: <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a>.</p>
+<p>The app has no user accounts. We don't keep your name, email or a profile of the diary's owner.</p>
+
+<h2>In short</h2>
+<p>Your diary is stored on your phone. Processing outside the phone — speech recognition, punctuation, monthly summaries and entry analysis by AI, and a backup in your own Google Drive — is turned on separately (everything except speech recognition only if you decide to) and is described honestly below: it isn't “everything stays on the device”, but it isn't “we see everything” either. AI features work with a Keepsake+ subscription.</p>
+
+<h2>Diary text</h2>
+<ul>
+  <li>It is stored on your phone in encrypted form; the encryption key is tied to the phone and never leaves it.</li>
+  <li>We don't keep your diary text and have no access to your diary. Text (or dictation audio) reaches our server only if you turn on the AI features described below, and only for as long as it takes to process it.</li>
+  <li>A deleted entry stays in the trash on your phone for 30 days (you can restore it), then it is erased for good, together with its photos.</li>
+</ul>
+
+<h2>Voice input</h2>
+<p>When you dictate an entry, the app passes the sound to Android's system speech recognition to turn it into text.</p>
+<ul>
+  <li><b>Over the internet (default).</b> Google processes the sound while recognizing it. This is an Android system feature, not our service. We don't receive or keep this recording.</li>
+  <li><b>On the device only (if you choose it in settings).</b> The sound doesn't leave the phone; words are recognized less accurately, especially at the start of phrases.</li>
+  <li><b>Precise transcription (if you choose it in settings, after separate consent).</b> The app records the dictation itself. While you speak, the text on the screen comes from Google's recognition, as in the first mode. After you stop recording, the sound (in pieces of up to 8 minutes, compressed) is sent through our server to Google Gemini, and the transcription replaces the text of that piece, unless you have already edited it. To spell names correctly, if AI entry analysis is on, up to 80 names of people, places and other things from your cards are sent with the sound. Our server doesn't save the sound or the text and doesn't write them to logs; Google processes them on the same terms as text sent for punctuation (below). The sound is kept in the app's private folder on your phone only until it is transcribed (without internet, until you are back online) and is then deleted; it doesn't go into the backup. If you choose another mode, sound is no longer sent.</li>
+  <li>In the first two modes the app itself doesn't record or save audio: only the finished text goes into the entry.</li>
+  <li>The recording screen always shows which mode is in use.</li>
+</ul>
+
+<h2>Punctuation (text polishing)</h2>
+<p>A separate feature, off by default. It is turned on only with your consent (in the introduction or in settings) and can be turned off in settings at any time.</p>
+<ul>
+  <li>When it is on, each dictated piece of text, together with a short fragment of the text before it (up to 200 characters, only to tell whether the piece starts a new sentence), is sent through our server to Google Gemini. Gemini adds punctuation and capital letters, removes filler words and obvious slips, and the result comes straight back to the app. Text you typed is sent only if you tap “Tidy up the text” in an entry yourself: then the whole text of that entry is sent in the same way, line by line.</li>
+  <li>Our server doesn't save these texts and doesn't write them to logs. It doesn't know whose they are: there are no accounts, and the server receives only an anonymous install identifier (a random value that the server issues for a week after checking that the app is genuine, see below), which is needed to limit the number of requests.</li>
+  <li>Google processes the text as the provider of the Gemini API on a paid plan: under its terms, such requests are not used to train models. Google keeps requests and responses for 55 days to detect violations of its usage rules; only authorized Google employees can access them (<a href="https://ai.google.dev/gemini-api/docs/usage-policies">Gemini API terms</a>).</li>
+  <li>The app checks the result: if AI changed more than punctuation, capital letters and a couple of extra words (for example, numbers or a noticeable share of the words), its version isn't used.</li>
+  <li>Text that has already been sent can't be recalled. After you turn the feature off, new pieces aren't sent, and responses to pieces already sent aren't used.</li>
+  <li>The server runs in Google Cloud (Madrid region, Spain). Google Cloud keeps technical logs of requests to the server (time, IP address, response code) for a limited time; they contain no entry text.</li>
+</ul>
+
+<h2>Monthly summaries</h2>
+<p>A separate feature, off by default, with its own consent (independent of the consent for punctuation). It is turned on in the “Insights” section and turned off there or in settings.</p>
+<ul>
+  <li>A summary is written only when you tap “Write summary” for a particular month. The texts of all entries of that month, with their dates and mood marks, are then sent through our server to Google Gemini, which writes a short summary of the month. Photos are not sent.</li>
+  <li>Our server doesn't save these texts and doesn't write them to logs; it receives only the anonymous install identifier (as for punctuation).</li>
+  <li>Google processes the texts on the same terms as described above for punctuation.</li>
+  <li>The same consent covers the best moments of the month: 3–5 short quotes from your entries. When you tap “Pick moments”, the texts of the month's entries with dates (without mood marks) are sent through our server to Google Gemini in the same way. The phone checks every quote against your entries and shows only word-for-word ones.</li>
+  <li>The year in review is built from monthly summaries: when you tap “Write year in review”, missing and outdated monthly summaries of that year are first written as described above, and then the texts of the monthly summaries are sent through our server to Google Gemini.</li>
+  <li>Finished summaries and moments are stored only on your phone and don't go into the backup; you can delete them.</li>
+  <li>AI can make mistakes or miss something. Texts that have already been sent can't be recalled.</li>
+</ul>
+
+<h2>Outside perspective</h2>
+<p>A separate feature, off by default, with its own consent (asked the first time you use it; turned off in settings, under “AI features”).</p>
+<ul>
+  <li>When you tap “Look”, the entries you chose — the latest few or ones picked one by one, no more than 30 — with their dates, and your question if you asked one, are sent through our server to Google Gemini, which writes an outside perspective on these entries. Photos and mood marks are not sent.</li>
+  <li>If you look by a tag or a feeling, its name, kind and the forms of the name found in your entries are sent, together with the entries that have it: up to 30 in full and up to 150 more as one line each (the short summary or the beginning).</li>
+  <li>Our server doesn't save these texts or the response and doesn't write them to logs; it receives only the anonymous install identifier. Google processes the texts on the same terms as described above for punctuation.</li>
+  <li>Finished perspectives are stored only on your phone and don't go into the backup; you can delete any of them. This is the opinion of an AI, not professional help, and it can be wrong. If your entries or question contain signs that a person is thinking of harming themselves, the app itself, without AI, shows helpline numbers. To choose numbers for the right country, it looks at the country of the mobile network or SIM card; this information isn't sent anywhere.</li>
+  <li>Texts that have already been sent can't be recalled.</li>
+</ul>
+
+<h2>Smart search</h2>
+<p>A separate feature, off by default, with its own consent. It is turned on the first time you tap “Smart search” in the diary search and turned off in settings (“AI features”).</p>
+<ul>
+  <li>When you ask a question in plain words and tap “Smart search”, the phone itself, without the internet, finds matching entries by the words and dates in the question — no more than 30. These entries with their dates and your question are sent through our server to Google Gemini, which answers the question from them. Photos and mood marks are not sent. If there are no matching entries, nothing is sent.</li>
+  <li>If AI entry analysis (below) is on, the cards of entries from the period in question are first sent through our server to Google Gemini — date, tags (names of people, places and other things), feelings, important day and short summary, no more than 300 — and AI picks the matching ones. Of those picked, up to 30 entries are sent in full and the rest only as short summaries. Entries that haven't been analyzed yet are found by words, as when analysis is off.</li>
+  <li>Our server doesn't save the texts and doesn't write them to logs; Google processes them on the same terms as described above for punctuation.</li>
+  <li>The answer isn't saved. AI can make mistakes, so the entries the answer is based on are shown below it. Texts that have already been sent can't be recalled.</li>
+</ul>
+
+<h2>AI entry analysis</h2>
+<p>A separate feature, off by default, with its own consent; it is turned on and off in settings (“AI features”).</p>
+<ul>
+  <li>AI makes a card for each entry: in short, what the day was about; the people, places, activities, stories, holidays and other things you write about; feelings; an important day; and, if “Rate mood” is on, a mood rating from 1 to 5. The cards make up the “Tags” list.</li>
+  <li>For this, the text of each entry with its date (up to 8,000 characters) is sent once through our server to Google Gemini — automatically, without tapping a button: all old entries right after you turn the feature on, new and changed ones when you close the entry. If the analysis is updated, entries may be sent again, also automatically. The names, kinds and name forms of people, places and other things already on the list are sent along with the entries so that AI recognizes them. Photos are not sent.</li>
+  <li>Entries may contain information about other people, including their health. It gets into the cards and the list just as it does into the diary itself. AI can make mistakes: you can remove any tag from an entry, and rename any person or place, merge it with another or hide it.</li>
+  <li>The cards and the list are stored on your phone, in the encrypted database together with the diary, and, if backup is on, also in the backup, as a separate file next to the entries (in the same unencrypted form as the backup of the entries). They are also included in the diary export. They are not saved on our server.</li>
+  <li>Tags and feelings you add yourself are stored in the same place and are included in the backup and export in the same way, even when entry analysis is off.</li>
+  <li>Our server doesn't save the texts and responses and doesn't write them to logs; Google processes them on the same terms as described above for punctuation.</li>
+  <li>Your own mood mark always comes first: AI doesn't change it. When you turn the feature off, the cards and AI mood ratings are deleted; your own marks and the list with your edits stay. Texts that have already been sent can't be recalled.</li>
+</ul>
+
+<h2>Photos</h2>
+<p>Photos are chosen through the phone's system gallery or camera; the app doesn't need separate access to your photos or camera. The file is compressed and all metadata is removed from it (location, time taken, phone model). Photos are stored in the app's private folder on your phone, protected by Android itself; we don't see or receive them. If you tap “Save to gallery” or “Share” yourself, a copy of the photo goes to the phone's gallery or to the app you chose.</p>
+
+<h2>Reminder</h2>
+<p>The daily reminder to write is off by default. If you turn it on, the app asks for permission to send notifications. The reminder works entirely on your phone, without our server and without the internet. So as not to remind you when there is already an entry for the day, the app keeps the date of the latest entry (only the date, no text) in its private folder on your phone. The notification itself contains only a prompt question and nothing from your diary.</p>
+
+<h2>Backup in Google Drive</h2>
+<p>A separate feature, off by default. If you turn it on:</p>
+<ul>
+  <li>You sign in to your Google account; Google handles the sign-in, and we don't see or store your password.</li>
+  <li>The app gets access only to the files it created in your Drive (the <code>drive.file</code> permission), not to your whole Drive.</li>
+  <li>Text, photos, tags, feelings and entry analysis cards (if analysis is on) are copied to the app's folder in your Google Drive in plain form (not encrypted by the app): they are protected by your Google account (password, two-step verification), not by us. <b>If someone gains access to your Google account, they will be able to read the backup of your diary.</b></li>
+  <li>By default, photos are copied only over Wi-Fi (you can change this in settings); text is copied over any network.</li>
+  <li>We don't receive a copy of your backup: it is only in your Drive. You can disconnect the backup and delete it at any time in the app's settings and in Google Drive itself.</li>
+</ul>
+
+<h2>Crash reports</h2>
+<p>Off by default. The app asks about them in the introduction; you can turn them on or off at any time in settings, under “Protection”.</p>
+<p>If you turn them on and the app crashes or shows an error, it sends a short report to Sentry (Functional Software, Inc.; reports are stored on servers in the European Union) so that we can find and fix the error.</p>
+<ul>
+  <li>The report contains: the type of error and the place in the app's code where it happened; the phone model, Android version and app version.</li>
+  <li>The report does not contain: entry text, photos, sound, names, email, what was on the screen, actions before the crash or any identifier of yours. The text of the error message itself is cut out before sending, because it sometimes contains text from the screen.</li>
+  <li>When a report is sent, Sentry sees the IP address of the connection; storing IP addresses is turned off in our Sentry project. Reports are kept for 30 days and then deleted.</li>
+</ul>
+
+<h2>Checking that the app is genuine (Play Integrity)</h2>
+<p>AI features cost money, so our server responds only to the genuine Keepsake app installed from Google Play.</p>
+<ul>
+  <li>When the app first needs an AI feature, and then about once a week, it asks Google Play for an integrity check (the Play Integrity service). Google Play itself checks that the app is genuine, unmodified and installed from Google Play and that the phone is an ordinary one, and issues an encrypted response. The app passes this response to our server, which decrypts it through Google and issues an anonymous install identifier for a week.</li>
+  <li>The response contains only information about the app and the phone (authenticity, install source, device integrity), not about you or your diary; our server doesn't save it. How Google processes this data is described in its privacy policy.</li>
+</ul>
+
+<h2>Keepsake+ subscription</h2>
+<p>AI features work with a Keepsake+ subscription; everything else in the app is free.</p>
+<ul>
+  <li>Google Play handles the purchase and payment. Your payment details stay with Google; we don't see them.</li>
+  <li>To unlock AI features, the app sends our server the purchase token issued by Google Play. The server checks it with Google — whether the subscription is active, which plan it is and until what date — and confirms the purchase. The server uses only this from Google's response and saves nothing from it.</li>
+  <li>The server doesn't store the purchase token itself. It stores only an irreversible hash of it, as the key for monthly limit counters (how much has been used this month), so that the limits aren't reset when the app is reinstalled. The counters are deleted automatically when they are no longer needed.</li>
+  <li>You can cancel the subscription at any time in Google Play; the features keep working until the end of the paid month.</li>
+</ul>
+
+<h2>Reporting an AI response</h2>
+<p>Under a summary, best moments, an outside perspective and a smart search answer there is a “Report” button. If you use it, only the reason you chose, the name of the feature and what produced the response (the model and the version of its instructions) are sent to our server, without the text of the response and without your entries. Reports go into the server log so that we can see where AI responds badly.</p>
+
+<h2>What we don't collect</h2>
+<p>We don't show ads, don't sell data or pass it to third parties for marketing, and don't track you across apps and websites.</p>
+
+<h2>Technical data</h2>
+<p>Like any app, when working over the internet (speech recognition, signing in to and syncing with Google Drive, AI features, the integrity check and purchases in Google Play), your phone exchanges technical connection data (such as the IP address) with Google — with Google services directly and with our server, which runs in Google Cloud — and, if you turned on crash reports, with Sentry. With a request to an AI feature, our server also receives the language of the app or of dictation (Russian or English), so that the response is in the right language.</p>
+
+<h2>Your rights</h2>
+<p>At any time you can: view, change or delete any entry and photo right in the app; erase all data from the phone with the “Erase all data” button in settings (together with the backup in Google Drive, if you wish); disconnect the backup and delete it from your Google Drive; switch or turn off voice input; remove the app completely with all local data by uninstalling it from the phone (the backup, if it was on, stays in your Drive until you delete it yourself).</p>
+<p>You can export the whole diary in settings, under “Export diary”: an archive with your entries in a machine-readable format (JSON) and photos, from which the diary can be restored or moved to another program, or a readable PDF. The export file isn't encrypted: anyone who gets it can read your diary.</p>
+
+<h2>Children</h2>
+<p>The app is intended for adults (18+). We don't knowingly collect data from minors.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the policy changes, the date at the top of the page will be updated; we will tell you about significant changes in the app.</p>
+
+<h2>Contact us</h2>
+<p>For privacy questions: <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a>.</p>
+
+</body>
+</html>
