@@ -153,6 +153,7 @@
   <li>To unlock AI features, the app sends our server the purchase token issued by Google Play. The server checks it with Google — whether the subscription is active, which plan it is and until what date — and confirms the purchase. The server uses only this from Google's response and saves nothing from it.</li>
   <li>The server doesn't store the purchase token itself. It stores only an irreversible hash of it, as the key for monthly limit counters (how much has been used this month), so that the limits aren't reset when the app is reinstalled. The counters are deleted automatically when they are no longer needed.</li>
   <li>You can cancel the subscription at any time in Google Play; the features keep working until the end of the paid month.</li>
+  <li>If you unlocked the features with a gift code, the app sends our server, instead of a purchase token, that code and a random number it created for gift codes (not a phone or device number): a regular code works on one phone. The server stores only the code's expiry date and irreversible hashes of the code and of that number, and doesn't know who the code was given to; monthly limit counters are kept by the hash of the code for a year: they show how many times each feature was used with the code, but not what you wrote or asked.</li>
 </ul>
 
 <h2>Reporting an AI response</h2>
