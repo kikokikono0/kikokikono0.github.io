@@ -34,7 +34,7 @@
 <body>
 
 <h1>Keepsake Privacy Policy</h1>
-<p class="meta">Effective date: December 19, 2026 · <a href="privacy.html" lang="ru" hreflang="ru">Русский</a></p>
+<p class="meta">Effective date: December 21, 2026 · <a href="privacy.html" lang="ru" hreflang="ru">Русский</a></p>
 
 <h2>Who we are</h2>
 <p>Keepsake (<code>com.kristinanikolaeva.diary</code>) is developed by Kristina Nikolaeva (“we”, “the developer”). Contact for privacy questions: <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a>.</p>
@@ -65,7 +65,7 @@
 <ul>
   <li>When it is on, each dictated piece of text, together with a short fragment of the text before it (up to 200 characters, only to tell whether the piece starts a new sentence), is sent through our server to Google Gemini. Gemini adds punctuation and capital letters, removes filler words and obvious slips, and the result comes straight back to the app. Text you typed is sent only if you tap “Tidy up the text” in an entry yourself: then the whole text of that entry is sent in the same way, line by line.</li>
   <li>Our server doesn't save these texts and doesn't write them to logs. It doesn't know whose they are: there are no accounts, and the server receives only an anonymous install identifier (a random value that the server issues for a week after checking that the app is genuine, see below), which is needed to limit the number of requests.</li>
-  <li>Google processes the text as the provider of the Gemini API on a paid plan: under its terms, such requests are not used to train models. Google keeps requests and responses for 55 days to detect violations of its usage rules; only authorized Google employees can access them (<a href="https://ai.google.dev/gemini-api/docs/usage-policies">Gemini API terms</a>).</li>
+  <li>Google processes the text as the provider of the Google Cloud service Vertex AI: under its terms, such requests are not used to train models. To respond faster, Google may keep them in temporary memory for up to 24 hours (<a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/data-governance">how Google Cloud handles data</a>). If an automated check suspects a violation of the usage rules, Google may store that request for up to 90 days, and authorized Google employees may view it (<a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/abuse-monitoring">about the check</a>). Requests may be processed on Google servers in different countries.</li>
   <li>The app checks the result: if AI changed more than punctuation, capital letters and a couple of extra words (for example, numbers or a noticeable share of the words), its version isn't used.</li>
   <li>Text that has already been sent can't be recalled. After you turn the feature off, new pieces aren't sent, and responses to pieces already sent aren't used.</li>
   <li>The server runs in Google Cloud (Madrid region, Spain). Google Cloud keeps technical logs of requests to the server (time, IP address, response code) for a limited time; they contain no entry text.</li>
