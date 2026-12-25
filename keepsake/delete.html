@@ -34,10 +34,10 @@
 <body>
 
 <h1>Keepsake — личный дневник: как удалить данные</h1>
-<p class="meta">Приложение «Keepsake — личный дневник» для Android и iPhone. Обновлено: 24 декабря 2026 г. · <a href="#english" lang="en">English</a></p>
+<p class="meta">Приложение «Keepsake — личный дневник» для Android и iPhone. Обновлено: 25 декабря 2026 г. · <a href="#english" lang="en">English</a></p>
 
 <div class="note">
-Аккаунтов в Keepsake нет: дневник хранится на вашем телефоне и, если вы включили копию, в вашем
+Для дневника аккаунт не нужен: он хранится на вашем телефоне и, если вы включили копию, в вашем
 собственном Google Drive или iCloud. На нашем сервере ваших записей, фото и звука нет, поэтому удалить их
 вы можете сами, без запроса к нам.
 </div>
@@ -56,7 +56,8 @@
 <ul>
   <li><b>Удалить приложение с телефона</b> — вместе с ним удаляются все данные на телефоне. Резервная копия в Google Drive или iCloud при этом остаётся, пока вы не удалите её сами.</li>
   <li><b>Удалить резервную копию вручную</b> — в Google Drive удалите папку «Keepsake» (у каждого дневника своя: «Keepsake — название дневника»). Копию в iCloud удалите в самом приложении.</li>
-  <li><b>Отменить подписку Keepsake+</b> — в Google Play → «Платежи и подписки», на iPhone — Настройки → ваше имя → «Подписки». Удаление данных подписку не отменяет.</li>
+  <li><b>Удалить аккаунт для входа по почте</b> (iPhone, если вы входили) — «Настройки» → «Keepsake+» → «Удалить аккаунт». Сервер сразу сотрёт хеш почты, связь с подпиской и все входы. Нет доступа к приложению — напишите нам с этой почты.</li>
+  <li><b>Отменить подписку Keepsake+</b> — в Google Play → «Платежи и подписки», на iPhone — Настройки → ваше имя → «Подписки». Если подписка оформлена на сайте — по ссылке в письме от lava.top. Удаление данных подписку не отменяет.</li>
 </ul>
 <p>Если не получается или остались вопросы — напишите на <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a>.</p>
 
@@ -68,7 +69,7 @@
 
 <h2>Что остаётся и как долго</h2>
 <ul>
-  <li><b>Наш сервер</b> текстов, фото и звука не хранит. На нём есть только счётчики месячных лимитов ИИ-функций, привязанные к необратимому хешу анонимного идентификатора установки или покупки, без имени, почты и содержимого дневника. Они удаляются автоматически: месячные — через месяц после окончания месяца, запас записей годовой подписки — через 2 года после покупки.</li>
+  <li><b>Наш сервер</b> текстов, фото и звука не хранит. На нём есть только счётчики месячных лимитов ИИ-функций, привязанные к необратимому хешу анонимного идентификатора установки или покупки, без имени, почты и содержимого дневника. Если вы входили по почте или платили на сайте, на нём есть ещё необратимый хеш вашей почты с номером подписки — до удаления аккаунта или два года без использования. Счётчики удаляются автоматически: месячные — через месяц после окончания месяца, запас записей годовой подписки — через 2 года после покупки.</li>
   <li><b>Google Cloud</b> (если вы включали функции нейросети) может до 24 часов держать запросы во временной памяти, а запросы, в которых автоматическая проверка заподозрила нарушение правил, — до 90 дней; отозвать уже отправленное нельзя.</li>
   <li><b>Отчёты о сбоях в Sentry</b> (если вы их включали) хранятся 30 дней.</li>
   <li><b>Сведения о покупке подписки</b> хранит Google Play или App Store по своим правилам.</li>
@@ -76,7 +77,7 @@
 
 <h2 lang="en" id="english">Keepsake: how to delete your data (English)</h2>
 <div lang="en">
-<p>Keepsake has no accounts: the diary is stored on your phone and, if you turned on backup, in your own Google Drive or iCloud. Our server does not keep your entries, photos or audio.</p>
+<p>You don't need an account to keep a diary: it is stored on your phone and, if you turned on backup, in your own Google Drive or iCloud. Our server does not keep your entries, photos or audio.</p>
 <ol>
   <li>Open Keepsake → the <b>Settings</b> tab.</li>
   <li>At the bottom, tap <b>Erase all data</b>.</li>
@@ -85,8 +86,9 @@
 </ol>
 <p>If you keep several diaries, this erases the diary that is currently open; open the others in Settings → Diary and erase them the same way, or uninstall the app to delete all of them from the phone at once.</p>
 <p>Deleted: all entries and photos, mood marks, monthly and yearly summaries, best moments, outside perspectives, entry analysis cards, audio waiting to be transcribed and settings on the phone; the Google Drive or iCloud backup if you checked it. Uninstalling the app also deletes all data on the phone (the backup stays: on Android until you delete the “Keepsake” folder in Google Drive, where each extra diary has its own folder, “Keepsake — diary name”; delete the iCloud backup in the app before uninstalling).</p>
-<p>Deleting data doesn't cancel a Keepsake+ subscription: cancel it in Google Play → Payments &amp; subscriptions, or on iPhone in Settings → your name → Subscriptions.</p>
-<p>Kept: our server only keeps monthly AI usage counters keyed by an irreversible hash of an anonymous install or purchase identifier (no name, email or diary content); they expire automatically one month after the month ends (the yearly-plan reserve after 2 years). If you used AI features, Google Cloud may keep requests in temporary memory for up to 24 hours, and requests that an automated check suspects of breaking the rules for up to 90 days; requests already sent can't be recalled. Crash reports (if enabled) are kept in Sentry for 30 days. Purchase records are kept by Google Play or the App Store.</p>
+<p>If you signed in with your email on iPhone, delete that account in Settings → Keepsake+ → <b>Delete account</b>: the server immediately erases the email hash, the link to the subscription and all sign-ins. If you can't open the app, write to us from that email.</p>
+<p>Deleting data doesn't cancel a Keepsake+ subscription: cancel it in Google Play → Payments &amp; subscriptions, or on iPhone in Settings → your name → Subscriptions. A subscription taken out on the website is cancelled with the link in the email from lava.top.</p>
+<p>Kept: our server only keeps monthly AI usage counters keyed by an irreversible hash of an anonymous install or purchase identifier (no name, email or diary content); they expire automatically one month after the month ends (the yearly-plan reserve after 2 years). If you signed in with your email or paid on the website, it also keeps an irreversible hash of your email with the subscription number until you delete the account or don't use it for two years. If you used AI features, Google Cloud may keep requests in temporary memory for up to 24 hours, and requests that an automated check suspects of breaking the rules for up to 90 days; requests already sent can't be recalled. Crash reports (if enabled) are kept in Sentry for 30 days. Purchase records are kept by Google Play or the App Store.</p>
 <p>Questions: <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a></p>
 </div>
 
