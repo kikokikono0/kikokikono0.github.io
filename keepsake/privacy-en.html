@@ -169,9 +169,9 @@
     <ul>
       <li>The email you enter is passed to lava.top for the payment. We don't store the email itself, only an irreversible hash of it together with the subscription number: this is how the subscription is found when you sign in on iPhone. You enter your card details on the lava.top page; we don't see them.</li>
       <li>After payment you get a personal code. The server stores the lava.top subscription number and the expiry date next to it, so unlike a gift code, such a code is linked to your email at lava.top.</li>
-      <li>The app checks your Google Play account's country on the phone, to show this option and the free trial only in Russia. The country is sent to the server only when you start the free trial.</li>
+      <li>The app checks your Google Play or App Store account's country on the phone: the free trial without a card, and on Android this payment option too, are shown only in Russia. The country is sent to the server only when you start the free trial.</li>
       <li>You can cancel the subscription using the link in the email from lava.top.</li>
-      <li><b>Free trial without a card.</b> When you tap “Try 7 days free”, the app sends the server the number Android gives this app on this phone (ANDROID_ID: it stays the same when the app is reinstalled and changes after a factory reset). The server stores only an irreversible hash of this number and the trial start date, so that the trial can't be taken again by reinstalling. The number itself isn't kept or used for anything else.</li>
+      <li><b>Free trial without a card.</b> It starts when you agree to turn on AI. On Android, the app then sends the server the number Android gives this app on this phone (ANDROID_ID: it stays the same when the app is reinstalled and changes after a factory reset). On iPhone, it sends a random number created by the app and a one-time Apple DeviceCheck token: it lets Apple remember that this device has already had the trial, without telling us whose device it is. The server stores only an irreversible hash of the number and the trial start date, so that the trial can't be taken again by reinstalling. The number itself and the token aren't kept or used for anything else.</li>
     </ul>
   </li>
   <li><b>Email sign-in (iPhone, optional).</b> It's needed only to unlock in the app a subscription taken out on the website.
@@ -179,7 +179,7 @@
       <li>You enter your email and the server sends a code to it. There is no password. A hash of the code is kept until the code is used and is deleted automatically.</li>
       <li>The server stores an irreversible hash of the email, the numbers of the subscriptions paid for with it on the website, and hashes of your sign-ins. The account contains no entries, photos or AI responses and isn't linked to the diary.</li>
       <li>The email itself is saved on your iPhone, to show which account you're signed in to. The messages are sent through Gmail (Google), so a copy of the message with your address stays in our mailbox's sent folder. It's used only to answer your questions; if you ask, we'll delete it before we next clean up the mailbox.</li>
-      <li>If you tick “Send me an email about Keepsake+” when signing in and you have no subscription, you'll get one message about how to take it out. This option is shown only when the app is in Russian. Without the tick there is no such message.</li>
+      <li>If you tick “Send me an email about Keepsake+” when signing in, or tap the button with the same name after signing in, and you have no subscription, you'll get a message about how to take it out. This option is shown only when the app is in Russian. Unless you ask, there is no such message.</li>
       <li>You can sign out and delete the account in the app: Settings → Keepsake+. On deletion the server immediately erases the email hash, the link to the subscription and all sign-ins. This doesn't cancel the subscription. An account that hasn't been used for two years is deleted automatically.</li>
     </ul>
   </li>
