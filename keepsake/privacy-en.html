@@ -34,14 +34,14 @@
 <body>
 
 <h1>Keepsake Privacy Policy</h1>
-<p class="meta">Effective date: December 30, 2026 · <a href="privacy.html" lang="ru" hreflang="ru">Русский</a></p>
+<p class="meta">Effective date: December 31, 2026 · <a href="privacy.html" lang="ru" hreflang="ru">Русский</a></p>
 
 <h2>Who we are</h2>
 <p>Keepsake (<code>com.kristinanikolaeva.diary</code>) is developed by Kristina Nikolaeva (“we”, “the developer”). This policy covers both Android and iPhone; where they differ, it says so. Contact for privacy questions: <a href="mailto:keepsake.diary.app@gmail.com">keepsake.diary.app@gmail.com</a>.</p>
 <p>You don't need an account to keep a diary, and the diary isn't on our server. On iPhone there is an optional email sign-in, used only to unlock a Keepsake+ subscription taken out on the website (see “Keepsake+ subscription”). We don't keep your name or a profile of the diary's owner.</p>
 
 <h2>In short</h2>
-<p>Your diary is stored on your phone. Processing outside the phone — speech recognition, punctuation, monthly summaries and entry analysis by AI, and a backup in your own Google Drive or iCloud — is turned on separately (everything except speech recognition only if you decide to) and is described honestly below: it isn't “everything stays on the device”, but it isn't “we see everything” either. AI features work with a Keepsake+ subscription.</p>
+<p>Your diary is stored on your phone. Processing outside the phone — speech recognition, punctuation, monthly summaries and entry analysis by AI, and a backup in your own Google Drive or iCloud — is turned on separately (everything except speech recognition only if you decide to) and is described honestly below: it isn't “everything stays on the device”, but it isn't “we see everything” either. AI features work with a Keepsake+ subscription; “On phone, with AI” dictation is free.</p>
 
 <h2>Diary text</h2>
 <ul>
@@ -52,12 +52,13 @@
 </ul>
 
 <h2>Voice input</h2>
-<p>When you dictate an entry, the app passes the sound to your phone's system speech recognition (Android or iOS) to turn it into text.</p>
+<p>When you dictate an entry, your phone's system speech recognition (Android or iOS) turns the sound into text; in the “On phone, with AI” mode, a neural network inside the app does it.</p>
 <ul>
-  <li><b>Over the internet (default).</b> Google, or Apple on iPhone, processes the sound while recognizing it. This is a system feature of the phone, not our service. We don't receive or keep this recording.</li>
-  <li><b>On the device only (if you choose it in settings).</b> The sound doesn't leave the phone; words are recognized less accurately, especially at the start of phrases.</li>
-  <li><b>Precise transcription (if you choose it in settings, after separate consent).</b> The app records the dictation itself. While you speak, the text on the screen comes from Google's recognition (Apple's on iPhone), as in the first mode. After you stop recording, the sound (in pieces of up to 8 minutes, compressed) is sent through our server to Google Gemini, and the transcription replaces the text of that piece, unless you have already edited it. To spell names correctly, if AI entry analysis is on, up to 80 names of people, places and other things from your cards are sent with the sound. Our server doesn't save the sound or the text and doesn't write them to logs; Google processes them on the same terms as text sent for punctuation (below). The sound is kept in the app's private folder on your phone only until it is transcribed (without internet, until you are back online) and is then deleted. If the sound couldn't be turned into text, it stays on your phone until you try again or delete it. The sound doesn't go into the backup. If you choose another mode, sound is no longer sent.</li>
-  <li>In the first two modes the app itself doesn't record or save audio: only the finished text goes into the entry.</li>
+  <li><b>Online (default).</b> Google, or Apple on iPhone, processes the sound while recognizing it. This is a system feature of the phone, not our service. We don't receive or keep this recording.</li>
+  <li><b>On phone (if you choose it in settings).</b> The sound doesn't leave the phone; words are recognized less accurately, especially at the start of phrases.</li>
+  <li><b>On phone, with AI (if you choose it in settings).</b> A neural network inside the app recognizes the speech. The sound doesn't leave the phone and isn't saved: it is in memory only while it is being recognized. The recognition model is downloaded once from Google Play or the App Store; no entries or sound are sent anywhere for this.</li>
+  <li><b>Online, with AI: precise transcription (if you choose it in settings, after separate consent).</b> The app records the dictation itself. While you speak, the text on the screen comes from Google's recognition (Apple's on iPhone), as in the first mode. After you stop recording, the sound (in pieces of up to 8 minutes, compressed) is sent through our server to Google Gemini, and the transcription replaces the text of that piece, unless you have already edited it. To spell names correctly, if AI entry analysis is on, up to 80 names of people, places and other things from your cards are sent with the sound. Our server doesn't save the sound or the text and doesn't write them to logs; Google processes them on the same terms as text sent for punctuation (below). The sound is kept in the app's private folder on your phone only until it is transcribed (without internet, until you are back online) and is then deleted. If the sound couldn't be turned into text, it stays on your phone until you try again or delete it. The sound doesn't go into the backup. If you choose another mode, sound is no longer sent.</li>
+  <li>In the “Online” and “On phone” modes the app itself doesn't record or save audio: only the finished text goes into the entry.</li>
   <li>The recording screen always shows which mode is in use.</li>
 </ul>
 
@@ -144,7 +145,7 @@
 <p>Off by default. The app asks about them in the introduction; you can turn them on or off at any time in settings, under “Protection”.</p>
 <p>If you turn them on and the app crashes, freezes or shows an error, it sends a short report to Sentry (Functional Software, Inc.; reports are stored on servers in the European Union) so that we can find and fix the error.</p>
 <ul>
-  <li>The report contains: the type of error and the place in the app's code where it happened; the phone model, Android or iOS version and app version.</li>
+  <li>The report contains: the type of error and the place in the app's code where it happened; if the app froze on iPhone, how many seconds it lasted; the phone model, Android or iOS version and app version.</li>
   <li>The report does not contain: entry text, photos, sound, names, email, what was on the screen, actions before the crash or any identifier of yours. The text of the error message itself is cut out before sending, because it sometimes contains text from the screen.</li>
   <li>When a report is sent, Sentry sees the IP address of the connection; storing IP addresses is turned off in our Sentry project. Reports are kept for 30 days and then deleted.</li>
 </ul>
